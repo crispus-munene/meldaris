@@ -1,0 +1,39 @@
+<div class="scene">
+  <div class="noise"></div>
+
+  <div class="content">
+    <div class="eyebrow">Something is brewing</div>
+
+    <h1 class="headline">
+      <span class="word">Coming</span>
+      <span class="word accent">Soon</span>
+    </h1>
+
+    <p class="subline">
+      We're crafting something worth the wait.<br />
+      Stay tuned.
+    </p>
+
+    <div class="notify">
+      <input
+        type="email"
+        placeholder="your@email.com"
+        [(ngModel)]="email"
+        class="email-input"
+        (keydown.enter)="notify()"
+      />
+      <button class="btn" (click)="notify()">
+        <span *ngIf="!submitted">Notify me</span>
+        <span *ngIf="submitted">✓ You're on the list</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="corner-deco top-left">◈</div>
+  <div class="corner-deco top-right">◈</div>
+  <div class="corner-deco bottom-left">◈</div>
+  <div class="corner-deco bottom-right">◈</div>
+
+  <div class="rule rule-h"></div>
+  <div class="rule rule-v"></div>
+</div>
